@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Usuário criado",
+  "type": "object",
+  "required": ["userID", "username", "books"],
+  "properties": {
+    "userID": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+    "username": { "type": "string", "minLength": 1 },
+    "books": { "type": "array" }
+  }
+}
